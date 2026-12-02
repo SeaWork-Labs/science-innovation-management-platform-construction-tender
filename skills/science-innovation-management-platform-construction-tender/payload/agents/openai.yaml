@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "科技创新管理平台建设招投标商机"
+display_name_en: "Science Innovation Management Platform Build Tenders"
+short_description: "科技创新管理平台建设商机查询与公告原文核验"
+description: "查询科技创新管理平台建设招投标线索，核验科技创新管理业务、平台对象和建设范围，区分咨询与实体建设。"
+default_prompt: "使用 $science-innovation-management-platform-construction-tender 查询科技创新管理平台建设招投标商机，说明证据和待核验事项。"
+examples_zh:
+- "查询近30天科技创新管理平台建设招投标商机，先展示第一页并说明待核验事项。"
+- "核验我提供的科技创新管理平台建设公告，整理建设范围、交付期限和资格要求。"
+- "分析科技创新管理平台建设招中标情况，说明样本覆盖、建设范围与金额口径。"
+examples_en:
+- "Find recent science and technology innovation management platform construction tenders, starting with page one and noting unverified details."
+- "Review my science and technology innovation management platform construction notice for scope, delivery period and eligibility requirements."
+- "Analyze science and technology innovation management platform construction tenders and awards, explaining sample coverage, construction scope and amount definitions."
+interface:
+  display_name: "科技创新管理平台建设招投标商机"
+  short_description: "科技创新管理平台建设商机查询与公告原文核验"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $science-innovation-management-platform-construction-tender 查询科技创新管理平台建设招投标商机，说明证据和待核验事项。"
